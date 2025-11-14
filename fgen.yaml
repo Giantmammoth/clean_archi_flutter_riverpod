@@ -1,0 +1,4 @@
+watch: false
+preview: false
+output: lib/src/constants/app_assets.g.dart
+name: AppAssets
